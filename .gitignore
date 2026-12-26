@@ -1,0 +1,13 @@
+/.build/
+*.o
+/game.elf
+/game.raw
+/game.map
+/game.ip.bin
+/game.iso
+/game.bin
+/game.cue
+/cd/0.bin
+/build.log
+/build/
+__pycache__/
